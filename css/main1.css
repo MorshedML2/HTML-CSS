@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+NO:wght@100..400&display=swap');
+/* @import url('https://fonts.googleapis.com/css2?family=Playwrite+DE+SAS:wght@100..400&display=swap'); */
+
+
+
+
+/* p{
+    color: red;
+     opacity: 10%;
+    font-family: "Playwrite DE SAS", cursive;
+} */
+
+
+
+/* h2{
+    font-family: "Playwrite NO", cursive;
+} */
+
+
+/* Universal */
+/* *{
+    font-family: "Playwrite NO", cursive;
+} */
+
+/* Element or tag  */
+/* p{
+    text-align: justify;
+
+} */
+
+/* Class */
+/* 
+
+    .classname{ css code }
+*/
+/* 
+li{
+    color: royalblue;
+}
+
+.six{
+    color: red;
+    text-decoration: underline;
+    font-size: 20px;
+} */
+
+/* ID */
+
+/* 
+    # idName{ css code }
+*/
+
+/* #serviceSection{
+    color: green;
+}
+
+#firendSection{
+    color: darkcyan;
+}
+
+#colleguesSection{
+    color: purple;
+    font-size: 25px;
+} */
+
+
+/* Group  */
+
+/* li,p,.ui {
+    color: red;
+} */
+
+
+/* Child */
+/* 
+    div > .wel{
+        color: red;
+    } */
+
+
+
+/* Attribute */
+
+ input{
+    color: salmon;
+    font-size: 29px;
+ }
+
+input[type="email"]{
+    color: blue;
+    font-size: 100px;
+}
+
